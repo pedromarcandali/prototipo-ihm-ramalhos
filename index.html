@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fornos – Ramalhos Brasil (protótipo de redesign)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c80500'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="legenda-prototipo">Protótipo de redesign (Tela 1 – menu de fornos) elaborado para a Avaliação Final de IHM da FAM. Não é o site oficial da Ramalhos Brasil. Telefones e e-mails são os do site atual; horários e prazos são ilustrativos.</div>
+
+<header class="topo">
+  <div class="faixa">
+    <a class="logo" href="index.html" aria-label="Ramalhos Brasil, página inicial">Ramalhos<span>]</span></a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#fornos" class="aberto" aria-expanded="true" aria-controls="fornos">Fornos ▾</a></li>
+        <li><a href="contato.html#assistencia">Assistência técnica</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="#">História</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Vagas</a></li>
+        <li><a class="destaque" href="contato.html#comprar">Pedir orçamento</a></li>
+      </ul>
+    </nav>
+    <div class="idioma" aria-label="Idioma do site">
+      <a href="#" aria-current="true" lang="pt-BR">PT</a><a href="#" lang="es">ES</a><a href="#" lang="en">EN</a>
+    </div>
+  </div>
+
+  <section class="mega" id="fornos" aria-labelledby="titulo-fornos">
+    <div class="grade">
+      <h2 id="titulo-fornos">Nossos fornos</h2>
+      <p class="dica">Escolha pelo tipo de forno ou pelo que você precisa. Cada modelo mostra para que serve e os principais recursos.</p>
+      <div class="filtros" role="group" aria-label="Filtrar por tipo">
+        <a href="#" aria-pressed="true">Todos</a><a href="#" aria-pressed="false">Lastro</a><a href="#" aria-pressed="false">Rotativo</a><a href="#" aria-pressed="false">Turbo (ventilado)</a><a href="#" aria-pressed="false">Anelar</a>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tipo">Turbo ventilado</span>
+          <h3>Turboram</h3>
+          <ul><li>Auto-lavagem com dosagem automática de detergente</li><li>Aquece de 0 °C a 300 °C em 12 minutos</li><li>Porta automática e painel touch</li></ul>
+          <div class="acoes"><a class="btn secundario" href="#">Ver detalhes</a><a class="btn primario" href="contato.html?modelo=Turboram#comprar">Pedir orçamento</a></div>
+        </article>
+        <article class="card">
+          <span class="tipo">Rotativo</span>
+          <h3>Rotoram</h3>
+          <ul><li>Grandes produções: até 80 assadeiras de uma vez</li><li>Elétrico, gás, diesel ou biocombustível</li><li>Painel touch com receitas</li></ul>
+          <div class="acoes"><a class="btn secundario" href="#">Ver detalhes</a><a class="btn primario" href="contato.html?modelo=Rotoram#comprar">Pedir orçamento</a></div>
+        </article>
+        <article class="card">
+          <span class="tipo">Lastro modular</span>
+          <h3>Modulram</h3>
+          <ul><li>Lastro elétrico montado em módulos</li><li>Controle preciso de temperatura</li><li>Indicado para pão artesanal</li></ul>
+          <div class="acoes"><a class="btn secundario" href="#">Ver detalhes</a><a class="btn primario" href="contato.html?modelo=Modulram#comprar">Pedir orçamento</a></div>
+        </article>
+        <article class="card">
+          <span class="tipo">Lastro elétrico</span>
+          <h3>Electram</h3>
+          <ul><li>Produção industrial em lastro</li><li>Câmaras modulares de até 23 m²</li><li>Vapor independente por câmara</li></ul>
+          <div class="acoes"><a class="btn secundario" href="#">Ver detalhes</a><a class="btn primario" href="contato.html?modelo=Electram#comprar">Pedir orçamento</a></div>
+        </article>
+        <article class="card">
+          <span class="tipo">Lastro compacto</span>
+          <h3>Compactram</h3>
+          <ul><li>Para espaços pequenos</li><li>Portas verticais e câmaras configuráveis</li><li>Vapor independente</li></ul>
+          <div class="acoes"><a class="btn secundario" href="#">Ver detalhes</a><a class="btn primario" href="contato.html?modelo=Compactram#comprar">Pedir orçamento</a></div>
+        </article>
+        <article class="card">
+          <span class="tipo">Turbo compacto</span>
+          <h3>Microram</h3>
+          <ul><li>Pequenas produções e padarias de bairro</li><li>Ventilação ajustável</li><li>Manutenção simples</li></ul>
+          <div class="acoes"><a class="btn secundario" href="#">Ver detalhes</a><a class="btn primario" href="contato.html?modelo=Microram#comprar">Pedir orçamento</a></div>
+        </article>
+        <article class="card">
+          <span class="tipo">Anelar</span>
+          <h3>Anelar</h3>
+          <ul><li>Grandes produções industriais</li><li>Câmaras de até 30 m²</li><li>Sistema de tubos com baixo consumo</li></ul>
+          <div class="acoes"><a class="btn secundario" href="#">Ver detalhes</a><a class="btn primario" href="contato.html?modelo=Anelar#comprar">Pedir orçamento</a></div>
+        </article>
+        <article class="card" style="background:#3a1312">
+          <span class="tipo">Não sabe qual escolher?</span>
+          <h3>Fale com um consultor</h3>
+          <ul><li>Diga o que você produz e quanto por dia</li><li>Indicamos o forno certo para o seu espaço</li></ul>
+          <div class="acoes"><a class="btn primario" href="https://wa.me/5519997547367">Chamar no WhatsApp</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</header>
+
+<main id="conteudo">
+  <p class="migalha">Início › Fornos</p>
+  <h1>Fornos profissionais para panificação</h1>
+  <p class="sub">Conteúdo da página inicial continua abaixo do menu.</p>
+</main>
+
+<a class="flutuante" href="https://wa.me/5519997547367">💬 Pedir orçamento pelo WhatsApp</a>
+</body>
+</html>
